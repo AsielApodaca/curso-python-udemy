@@ -1,0 +1,1 @@
+print("Tu nombre es " + input("Tu nombre es?") + " " + input("y tu apellido?"))
